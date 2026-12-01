@@ -190,8 +190,6 @@ As demais opções já possuem valores adequados ao ambiente local:
 | `TRANSCRIPT_IP_COOLDOWN_SECONDS` | `21600` | Pausa após detecção de bloqueio por IP |
 | `YOUTUBE_TRANSCRIPT_PROXY` | vazio | Proxy HTTP/HTTPS opcional |
 
-> Nunca compartilhe o arquivo `.env`.
-
 ## Como executar no Windows
 
 ### Opção rápida
