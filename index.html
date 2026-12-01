@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7f8f5" />
+    <link rel="icon" href="/favicon.svg" />
+    <title>GrowTube</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      if (window.location.protocol === "file:") {
+        document.documentElement.lang = "pt-BR";
+        document.body.style.margin = "0";
+        document.body.style.fontFamily = "Arial, sans-serif";
+        document.body.style.background = "#090909";
+        document.getElementById("root").innerHTML = `
+          <main style="min-height:100vh;display:grid;place-items:center;padding:24px;box-sizing:border-box;color:#f5f5f5">
+            <section style="max-width:620px;padding:36px;border:1px solid #282828;border-radius:12px;background:#131313;box-shadow:0 16px 48px rgba(0,0,0,.45)">
+              <div style="display:inline-grid;place-items:center;width:42px;height:42px;border-radius:9px;color:#fff;background:#ff3b30;font-weight:700">G</div>
+              <h1 style="margin:20px 0 10px;font-size:28px">Inicie o GrowTube pelo servidor local</h1>
+              <p style="margin:0 0 18px;color:#8b8b8b;line-height:1.6">O arquivo-fonte não pode ser executado diretamente pelo protocolo <code>file://</code>. Isso é uma proteção normal do navegador para módulos JavaScript.</p>
+              <ol style="padding-left:20px;line-height:1.8;color:#bdbdbd">
+                <li>Feche esta aba.</li>
+                <li>Execute <strong>iniciar-growtube.bat</strong> nesta pasta.</li>
+                <li>Aguarde a abertura de <strong>http://localhost:5173</strong>.</li>
+              </ol>
+            </section>
+          </main>`;
+      }
+    </script>
+    <script type="module">
+      if (window.location.protocol !== "file:") {
+        import("/src/main.tsx");
+      }
+    </script>
+  </body>
+</html>
